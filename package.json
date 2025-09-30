@@ -1,0 +1,14 @@
+{
+  "name": "shuffle-helper",
+  "type": "module",
+  "author": "Thomas Frank",
+  "company": "Node Hill",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
