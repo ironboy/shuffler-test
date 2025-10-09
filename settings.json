@@ -1,0 +1,10 @@
+[
+  {
+    "route": "/api/log-normal",
+    "logfile": "log-normal.txt"
+  },
+  {
+    "route": "/api/log-severe",
+    "logfile": "log-severe.txt"
+  }
+]
